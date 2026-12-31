@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "cb760c089d438f32af654bb1037839c607451880",
+    "author": "Mohammed Ali <mohammed.ali@interstellar-egypt.com>",
+    "time": "2026-12-31T04:36:18Z",
+    "files": 17,
+    "merge": true,
+    "message": "Merge pull request #228 from ropensci/v2.4.0\n\nV2.4.0"
+  },
+  "repo": "https://github.com/ropensci/dbparser",
+  "pkg": "dbparser",
+  "time": "2026-12-31T04:55:00Z"
+}
